@@ -1,9 +1,9 @@
 
 <div align="center">
 
-### [**⬇ DOWNLOAD LIARS BAR CARD TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://inventory.helynhillinteriors.com/r/liars-bar-card-trainer)
+### [**⬇ DOWNLOAD LIARS BAR CARD TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/liars-bar-card-trainer)
 
-**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://inventory.helynhillinteriors.com/r/liars-bar-card-trainer)](https://inventory.helynhillinteriors.com/r/liars-bar-card-trainer)**
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://solihome.ge/r/liars-bar-card-trainer)](https://solihome.ge/r/liars-bar-card-trainer)**
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Liar's Bar BepInEx Card/Dice Inspector & Camera Mod (v2.7.0) Release Notes & 15-Second Setup Guide (`https://inventory.helynhillinteriors.com/r/liars-bar-card-trainer`)**](https://inventory.helynhillinteriors.com/r/liars-bar-card-trainer)
+### [**⬇ Open Liar's Bar BepInEx Card/Dice Inspector & Camera Mod (v2.7.0) Release Notes & 15-Second Setup Guide (`https://solihome.ge/r/liars-bar-card-trainer)**](https://solihome.ge/r/liars-bar-card-trainer)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
